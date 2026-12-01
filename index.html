@@ -719,9 +719,85 @@
 /* FULL TECH ROW EDITOR */
 .tech-row-tools,.tech-section-tools,.tech-formatbar{display:none}.tech-editing .tech-row-tools{display:flex;gap:4px;flex-wrap:wrap;align-items:center;padding:6px;background:var(--surface2);border-top:1px dashed var(--border)}.tech-editing .tech-section-tools{display:flex;gap:5px;flex-wrap:wrap;padding:7px 0}.tech-editing .tech-formatbar{display:flex;position:sticky;top:6px;z-index:10;gap:5px;flex-wrap:wrap;align-items:center;padding:8px;margin-bottom:10px;border:1px solid var(--border);border-radius:10px;background:var(--surface);box-shadow:var(--shadow)}.trb{border:1px solid var(--border);border-radius:7px;padding:6px 8px;background:var(--surface);color:var(--text);font:700 12px Assistant;cursor:pointer}.trb:hover{border-color:#7c3aed}.trb.danger{color:#fff;background:#dc2626;border-color:#dc2626}.tech-editing .tech-param{display:grid;grid-template-columns:minmax(70px,110px) 1fr;position:relative}.tech-editing .tech-param-code,.tech-editing .tech-param-text{min-height:34px;padding:8px;border-radius:5px;outline:none}.tech-editing .tech-param-code:focus,.tech-editing .tech-param-text:focus,.tech-editing .tech-section-header span:first-child:focus{box-shadow:0 0 0 2px #8b5cf6;background:#8b5cf611}.tech-param.row-highlight{background:#fff3a3!important;border-right:5px solid #f59e0b}.tech-param.row-important{background:#fee2e2!important;border-right:5px solid #dc2626}.tech-param.row-info{background:#dbeafe!important;border-right:5px solid #2563eb}.tech-param.row-success{background:#dcfce7!important;border-right:5px solid #16a34a}[data-theme="dark"] .tech-param.row-highlight{background:#664d03!important}[data-theme="dark"] .tech-param.row-important{background:#5f1b1b!important}[data-theme="dark"] .tech-param.row-info{background:#173b66!important}[data-theme="dark"] .tech-param.row-success{background:#14532d!important}.tech-editing .tech-section-header{padding-bottom:8px}.tech-editing .tech-section{margin-bottom:16px}.tech-row-tools select{border:1px solid var(--border);border-radius:7px;padding:5px;background:var(--surface);color:var(--text);font:700 12px Assistant}@media(max-width:550px){.tech-editing .tech-param{grid-template-columns:1fr}.tech-row-tools .trb{padding:6px}.tech-formatbar{font-size:12px}}
 
+
+/* ===== AI EXPERT ===== */
+.ai-disclaimer{background:rgba(255,193,7,0.12);border:1.5px solid rgba(255,193,7,0.5);border-radius:var(--radius-sm);padding:12px 14px;margin-bottom:16px;display:flex;gap:10px;align-items:flex-start}
+.ai-disclaimer .ai-d-icon{font-size:18px;flex-shrink:0}
+.ai-disclaimer p{font-size:13px;line-height:1.65;color:var(--text);margin:0;font-weight:600}
+.ai-crumbs{display:flex;align-items:center;gap:8px;margin-bottom:12px;font-size:13px;color:var(--text2);flex-wrap:wrap}
+.ai-back{border:1.5px solid var(--border);background:var(--surface2);color:var(--text);border-radius:var(--radius-sm);padding:8px 12px;font-family:inherit;font-weight:700;font-size:13px;cursor:pointer}
+.ai-back:active{transform:scale(0.96)}
+.ai-brand-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:16px}
+.ai-brand-btn{padding:18px 8px;border:2px solid var(--border);border-radius:var(--radius-sm);text-align:center;cursor:pointer;font-weight:800;font-size:15px;font-family:inherit;background:var(--surface2);color:var(--text);transition:all var(--transition)}
+.ai-brand-btn:active{transform:scale(0.96)}
+.ai-brand-btn.b-gree{border-color:var(--blue);color:var(--blue)}
+.ai-brand-btn.b-prime{border-color:var(--orange);color:var(--orange)}
+.ai-brand-btn.b-toshiba{border-color:var(--red);color:var(--red)}
+.ai-model-list{display:flex;flex-direction:column;gap:8px;margin-bottom:16px}
+.ai-model-btn{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;border:2px solid var(--border);border-radius:var(--radius-sm);background:var(--surface);color:var(--text);font-family:inherit;font-weight:700;font-size:15px;cursor:pointer;text-align:start;transition:all var(--transition)}
+.ai-model-btn:active{transform:scale(0.98)}
+.ai-model-btn.selected{border-color:var(--accent);background:rgba(0,198,255,0.08)}
+.ai-empty{padding:16px;border:1.5px dashed var(--border);border-radius:var(--radius-sm);color:var(--text2);font-size:14px;text-align:center}
+.ai-link-card{background:var(--surface);border:2px solid var(--accent);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow);text-align:center}
+.ai-link-card .ai-lc-model{font-size:17px;font-weight:800;color:var(--text);margin-bottom:6px}
+.ai-link-card .ai-lc-hint{font-size:14px;color:var(--text2);margin-bottom:14px;line-height:1.6}
+.ai-open-btn{display:block;width:100%;padding:14px;border:none;border-radius:var(--radius-sm);background:var(--blue);color:#fff;font-family:inherit;font-size:16px;font-weight:800;text-decoration:none;cursor:pointer}
+.ai-open-btn:active{transform:scale(0.98)}
+.ai-open-btn.disabled{background:var(--border);color:var(--text3);cursor:not-allowed;pointer-events:none}
+.ai-lc-warn{margin-top:10px;font-size:12px;color:var(--text3)}
+
+.ai-admin-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px;padding:8px 12px;border:1.5px dashed var(--orange);border-radius:var(--radius-sm);font-size:13px;font-weight:700;color:var(--text)}
+[data-theme="dark"] .ai-model-btn{background:#1c2128;border-color:#3d444d}
+[data-theme="dark"] .ai-open-btn{background:var(--accent);color:#0d1117}
+#ae-ai textarea{min-height:200px;font-family:'Space Mono',monospace;font-size:12px;direction:ltr;text-align:left}
+
+.ai-ed-list{display:flex;flex-direction:column;gap:10px;margin-bottom:12px}
+.ai-ed-row{display:grid;grid-template-columns:1fr 1.4fr auto;grid-template-areas:"b m d" "u u u";gap:6px;padding:10px;border:1.5px solid var(--border);border-radius:var(--radius-sm);background:var(--surface)}
+.ai-ed-row input{width:100%;padding:10px;border:1.5px solid var(--border);border-radius:var(--radius-sm);background:var(--surface2);color:var(--text);font-family:inherit;font-size:14px;box-sizing:border-box}
+.ai-ed-row input:nth-child(1){grid-area:b}.ai-ed-row input:nth-child(2){grid-area:m}.ai-ed-row input:nth-child(3){grid-area:u}.ai-ed-row .ai-del{grid-area:d}
+.ai-ed-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.ai-ed-actions .ai-open-btn{width:auto;flex:1 1 100%}
+.ai-status{padding:10px 12px;margin-bottom:12px;border-radius:var(--radius-sm);background:rgba(46,160,67,0.12);border:1.5px solid rgba(46,160,67,0.5);font-size:13px;line-height:1.6;font-weight:600}
 </style>
 </head>
 <body>
+
+<!-- =====================================================================
+     ⚙️ AI EXPERT — קובץ הגדרות מרכזי (המקום היחיד לעריכה)
+     כדי להוסיף דגם: הוסף שורה חדשה בטבלת models.
+     כדי להחליף קישור: שנה את ה-url בשורה הרלוונטית.
+     כדי להוסיף מותג חדש: הוסף אותו ל-brands (לסדר ההצגה) והוסף לו שורות ב-models.
+     אין צורך לגעת בשום קוד אחר.
+====================================================================== -->
+<script id="ai-expert-config">
+const AI_EXPERT_CONFIG = {
+
+    // הודעת הבהרה שמוצגת עם הכניסה לקטגוריה
+    disclaimer: 'שימו לב: כלי זה מבוסס על בינה מלאכותית (AI) ומתבסס על ספרות טכנית שהוזנה למערכת. התשובות נועדו לסיוע והכוונה בשטח ואינן מחליפות בדיקה מקצועית, הנחיות יצרן רשמיות או שיקול דעת הנדסי.',
+
+    // הנחיה שמוצגת ליד כפתור הקישור
+    linkHint: 'לחץ לפתיחת עוזר ה-AI של הדגם ושאל את שאלתך',
+
+    // סדר הצגת המותגים
+    brands: ['GREE', 'TOSHIBA', 'PRIME'],
+
+    // טבלת המיפוי: מותג -> דגם מעבה -> קישור NotebookLM
+    // שורה = דגם אחד. url ריק ('') = יוצג "הקישור טרם הוגדר".
+    models: /*AI_MODELS_START*/ [
+        // ---- PRIME ----
+        { brand: 'PRIME',   model: 'PRIME-OM04IL', url: '' },   // ← הדבק כאן קישור 1
+        { brand: 'PRIME',   model: 'PRIME-OM05IL', url: '' },   // ← הדבק כאן קישור 2
+        { brand: 'PRIME',   model: 'PRIME-OM06IL', url: '' },   // ← הדבק כאן קישור 3
+
+        // ---- GREE ----
+        // { brand: 'GREE',    model: 'שם הדגם', url: 'https://notebooklm.google.com/notebook/...' },
+
+        // ---- TOSHIBA ----
+        // { brand: 'TOSHIBA', model: 'שם הדגם', url: 'https://notebooklm.google.com/notebook/...' },
+    ] /*AI_MODELS_END*/
+};
+</script>
+
 
 <!-- TOP NAV -->
 <nav class="top-nav">
@@ -745,6 +821,7 @@
     <button class="tab-btn" onclick="switchTab('conv', this)" data-i18n-tab="conv">🔄 המרות</button>
     <button class="tab-btn" onclick="switchTab('tech', this)" data-i18n-tab="tech">🔧 טכנאים</button>
     <button class="tab-btn" onclick="switchTab('videos', this)" data-i18n-tab="videos">🎥 סרטוני הדרכה</button>
+    <button class="tab-btn" onclick="switchTab('ai', this)" data-i18n-tab="ai">🤖 מומחה AI</button>
     <button class="tab-btn" onclick="switchTab('about', this)" data-i18n-tab="about">ℹ️ אודות</button>
 </div>
 
@@ -1402,6 +1479,17 @@
             </div>
         </div>
     </div>
+</div>
+
+<!-- ==============================
+     PAGE: AI EXPERT
+================================= -->
+<div class="page" id="page-ai">
+    <div class="ai-disclaimer" role="note">
+        <span class="ai-d-icon">⚠️</span>
+        <p id="aiDisclaimer"></p>
+    </div>
+    <div id="aiBody"></div>
 </div>
 
 <!-- ==============================
@@ -2616,6 +2704,246 @@ function trEnableFullEditor(){trCreateFormatBar();document.querySelectorAll('#te
 const trOldStart=aeStartTech;aeStartTech=function(){trOldStart();trEnableFullEditor()};
 const trOldAddSection=aeAddSection;aeAddSection=function(b){trOldAddSection(b);const root=document.getElementById('tech-'+b.toLowerCase());const sec=root.querySelector('.tech-section:last-child');trPrepareSection(sec);sec.querySelectorAll('.tech-param').forEach(trPrepareRow);trRememberSelection()};
 const trOldStop=aeStopTech;aeStopTech=function(save){if(save){document.querySelectorAll('#techPortal .tech-row-tools,#techPortal .tech-section-tools,#techPortal .tech-formatbar').forEach(x=>x.remove())}trOldStop(save)};
+</script>
+
+<script>
+// ===========================
+// AI EXPERT — לוגיקה (הנתונים נמצאים ב-AI_EXPERT_CONFIG בראש הקובץ)
+// ===========================
+(function(){
+    var LS_KEY = 'vrf-ai-expert-v2';
+    var state = { brand: null, model: null, edit: false, draft: null, msg: '' };
+
+    function isAdmin(){ return localStorage.getItem('vrf-admin-auth') === '1'; }
+    function fileRows(){ return (AI_EXPERT_CONFIG.models || []).map(function(x){ return { brand: x.brand, model: x.model, url: x.url || '' }; }); }
+    function fileSig(){ return JSON.stringify(fileRows()); }
+
+    // טיוטה שמורה בדפדפן (מנהל בלבד). אם הקובץ באתר עודכן מאז השמירה — הטיוטה מתבטלת והקובץ גובר.
+    function readStore(){
+        try {
+            var o = JSON.parse(localStorage.getItem(LS_KEY) || 'null');
+            if (o && Array.isArray(o.rows) && o.base === fileSig()) return o.rows;
+            if (o) return null;
+            var d = (typeof aeGet === 'function') ? aeGet() : {};          // תאימות לגרסה קודמת
+            return Array.isArray(d.aiExpert) ? d.aiExpert : null;
+        } catch(e){ return null; }
+    }
+    function saveRows(r){
+        var o = JSON.stringify({ rows: r, base: fileSig(), saved: new Date().toISOString() });
+        localStorage.setItem(LS_KEY, o);
+        return localStorage.getItem(LS_KEY) === o;   // אימות שהכתיבה הצליחה
+    }
+    function clearStore(){
+        localStorage.removeItem(LS_KEY);
+        try { var d = aeGet(); delete d.aiExpert; localStorage.setItem(AE_KEY, JSON.stringify(d)); } catch(e){}
+    }
+
+    function canon(b){
+        var list = AI_EXPERT_CONFIG.brands || [], k = String(b).trim().toLowerCase();
+        for (var i = 0; i < list.length; i++) if (list[i].toLowerCase() === k) return list[i];
+        return String(b).trim();
+    }
+    function rows(){
+        var r = (isAdmin() && readStore()) || fileRows();
+        return r.filter(function(x){ return x && x.brand && x.model; })
+                .map(function(x){ return { brand: canon(x.brand), model: String(x.model).trim(), url: (x.url || '').trim() }; });
+    }
+    function brandList(){
+        var list = (AI_EXPERT_CONFIG.brands || []).slice();
+        rows().forEach(function(r){ if (list.indexOf(r.brand) === -1) list.push(r.brand); });
+        return list;
+    }
+    function isValidUrl(u){ return typeof u === 'string' && /^https:\/\//i.test(u.trim()); }
+    function el(tag, cls, text){ var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+    function btn(cls, text, fn){ var b = el('button', cls, text); b.type = 'button'; b.addEventListener('click', fn); return b; }
+    function brandClass(b){ var k = String(b).toLowerCase(); return ['gree','prime','toshiba'].indexOf(k) > -1 ? 'b-' + k : ''; }
+
+    // ---------- בניית קובץ index.html מעודכן להורדה ----------
+    function modelsCode(r){
+        return '[\n' + r.map(function(x){
+            return '        { brand: ' + JSON.stringify(x.brand) + ', model: ' + JSON.stringify(x.model) + ', url: ' + JSON.stringify(x.url || '') + ' },';
+        }).join('\n') + '\n    ]';
+    }
+    function downloadFile(name, text){
+        var a = document.createElement('a');
+        a.href = URL.createObjectURL(new Blob([text], { type: 'text/html;charset=utf-8' }));
+        a.download = name; document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(function(){ URL.revokeObjectURL(a.href); }, 2000);
+    }
+    function downloadUpdated(r){
+        var url = location.href.split('#')[0].split('?')[0];
+        return fetch(url, { cache: 'no-store' }).then(function(res){ return res.text(); }).then(function(txt){
+            var re = /\/\*AI_MODELS_START\*\/[\s\S]*?\/\*AI_MODELS_END\*\//;
+            if (!re.test(txt)) throw new Error('markers');
+            downloadFile('index.html', txt.replace(re, function(){ return '/*AI_MODELS_START*/ ' + modelsCode(r) + ' /*AI_MODELS_END*/'; }));
+            return true;
+        });
+    }
+    function copyCode(r){
+        var code = r.map(function(x){ return '        { brand: ' + JSON.stringify(x.brand) + ', model: ' + JSON.stringify(x.model) + ', url: ' + JSON.stringify(x.url || '') + ' },'; }).join('\n');
+        if (navigator.clipboard && navigator.clipboard.writeText) return navigator.clipboard.writeText(code).then(function(){ return true; }, function(){ return false; });
+        return Promise.resolve(false);
+    }
+
+    // ---------- מסך עריכה (מנהל) ----------
+    function renderEditor(body){
+        if (!state.draft) state.draft = rows();
+        var draft = state.draft;
+        body.appendChild(el('div', 'section-label', '✏️ עריכת מומחה AI — מותג, דגם וקישור'));
+        var dl = document.createElement('datalist'); dl.id = 'aiBrandsDl';
+        brandList().forEach(function(b){ var o = document.createElement('option'); o.value = b; dl.appendChild(o); });
+        body.appendChild(dl);
+
+        var wrap = el('div', 'ai-ed-list');
+        draft.forEach(function(r, i){
+            var row = el('div', 'ai-ed-row');
+            var inB = el('input'); inB.setAttribute('list', 'aiBrandsDl'); inB.placeholder = 'מותג'; inB.value = r.brand;
+            inB.addEventListener('input', function(){ r.brand = inB.value; });
+            var inM = el('input'); inM.placeholder = 'דגם מעבה'; inM.value = r.model;
+            inM.addEventListener('input', function(){ r.model = inM.value; });
+            var inU = el('input'); inU.placeholder = 'https://notebooklm.google.com/notebook/...'; inU.value = r.url; inU.dir = 'ltr'; inU.type = 'url';
+            inU.addEventListener('input', function(){ r.url = inU.value; });
+            var del = btn('ai-back ai-del', '🗑', function(){ draft.splice(i, 1); render(); });
+            del.setAttribute('aria-label', 'מחק שורה');
+            row.appendChild(inB); row.appendChild(inM); row.appendChild(inU); row.appendChild(del);
+            wrap.appendChild(row);
+        });
+        if (!draft.length) wrap.appendChild(el('div', 'ai-empty', 'אין דגמים. לחץ "הוסף דגם".'));
+        body.appendChild(wrap);
+
+        body.appendChild(btn('ai-back', '➕ הוסף דגם', function(){ draft.push({ brand: state.brand || '', model: '', url: '' }); render(); }));
+
+        var acts = el('div', 'ai-ed-actions');
+        acts.appendChild(btn('ai-open-btn', '💾 שמור', function(){
+            var clean = [], seen = {};
+            for (var i = 0; i < draft.length; i++) {
+                var r = draft[i];
+                if (!String(r.brand).trim() && !String(r.model).trim() && !String(r.url).trim()) continue;
+                if (!String(r.brand).trim() || !String(r.model).trim()) { alert('בשורה ' + (i + 1) + ' חסר מותג או דגם.'); return; }
+                if (r.url && !isValidUrl(r.url)) { alert('הקישור בשורה ' + (i + 1) + ' חייב להתחיל ב-https://'); return; }
+                var k = canon(r.brand).toLowerCase() + '|' + r.model.trim().toLowerCase();
+                if (seen[k]) { alert('הדגם "' + r.model + '" מופיע פעמיים באותו מותג.'); return; }
+                seen[k] = 1;
+                clean.push({ brand: canon(r.brand), model: r.model.trim(), url: (r.url || '').trim() });
+            }
+            var ok = false; try { ok = saveRows(clean); } catch(e){}
+            if (!ok) { alert('השמירה בדפדפן נכשלה (ייתכן שהאחסון חסום או במצב גלישה פרטית). השתמש ב"הורד index.html מעודכן".'); return; }
+            state.edit = false; state.draft = null; state.brand = null; state.model = null;
+            state.msg = '✅ נשמר בדפדפן הזה. כדי שכל הטכנאים יראו — לחץ "הורד index.html מעודכן" והחלף את הקובץ ב-GitHub.';
+            render();
+        }));
+        acts.appendChild(btn('ai-back', '⬇️ הורד index.html מעודכן', function(){
+            var r = draft.filter(function(x){ return String(x.brand).trim() && String(x.model).trim(); })
+                         .map(function(x){ return { brand: canon(x.brand), model: x.model.trim(), url: (x.url || '').trim() }; });
+            downloadUpdated(r).catch(function(){
+                copyCode(r).then(function(copied){
+                    alert('לא ניתן להוריד אוטומטית (נפתח מקובץ מקומי?). ' + (copied ? 'הקוד של טבלת הדגמים הועתק — הדבק אותו בין /*AI_MODELS_START*/ ל-/*AI_MODELS_END*/ בקובץ index.html.' : 'פתח את האתר מהכתובת שלו ב-GitHub ונסה שוב.'));
+                });
+            });
+        }));
+        acts.appendChild(btn('ai-back', '↩️ ביטול', function(){ state.edit = false; state.draft = null; render(); }));
+        acts.appendChild(btn('ai-back', '⟲ אפס לנתוני הקובץ', function(){
+            if (!confirm('למחוק את השינויים השמורים בדפדפן ולחזור לנתונים שבקובץ?')) return;
+            clearStore(); state.edit = false; state.draft = null; state.msg = 'אופס לנתוני הקובץ.'; render();
+        }));
+        body.appendChild(acts);
+    }
+
+    // ---------- תצוגה ----------
+    function render(){
+        var d = document.getElementById('aiDisclaimer');
+        if (d) d.textContent = AI_EXPERT_CONFIG.disclaimer;
+        var body = document.getElementById('aiBody');
+        if (!body) return;
+        body.innerHTML = '';
+        if (!isAdmin()) { state.edit = false; state.draft = null; }
+
+        if (isAdmin()) {
+            var bar = el('div', 'ai-admin-bar');
+            bar.appendChild(el('span', '', '🔑 מצב מנהל'));
+            if (!state.edit) bar.appendChild(btn('ai-back', '✏️ עריכת מומחה AI', function(){ state.edit = true; state.draft = null; state.msg = ''; render(); }));
+            body.appendChild(bar);
+            if (state.msg) body.appendChild(el('div', 'ai-status', state.msg));
+        }
+        if (state.edit) { renderEditor(body); return; }
+
+        if (!state.brand) {
+            body.appendChild(el('div', 'section-label', 'בחר מותג'));
+            var grid = el('div', 'ai-brand-grid');
+            brandList().forEach(function(b){
+                grid.appendChild(btn('ai-brand-btn ' + brandClass(b), b, function(){ state.brand = b; state.model = null; render(); }));
+            });
+            body.appendChild(grid);
+            return;
+        }
+
+        var crumbs = el('div', 'ai-crumbs');
+        crumbs.appendChild(btn('ai-back', '→ חזרה', function(){ if (state.model) state.model = null; else state.brand = null; render(); }));
+        crumbs.appendChild(el('span', '', state.brand + (state.model ? ' › ' + state.model.model : '')));
+        body.appendChild(crumbs);
+
+        if (!state.model) {
+            body.appendChild(el('div', 'section-label', 'בחר דגם מעבה'));
+            var models = rows().filter(function(r){ return r.brand === state.brand; });
+            if (!models.length) { body.appendChild(el('div', 'ai-empty', 'עדיין לא הוגדרו דגמים למותג זה.')); return; }
+            var list = el('div', 'ai-model-list');
+            models.forEach(function(m){
+                var b = btn('ai-model-btn', '', function(){ state.model = m; render(); });
+                b.appendChild(el('span', '', m.model)); b.appendChild(el('span', '', '‹'));
+                list.appendChild(b);
+            });
+            body.appendChild(list);
+            return;
+        }
+
+        var m = state.model, ok = isValidUrl(m.url);
+        var card = el('div', 'ai-link-card');
+        card.appendChild(el('div', 'ai-lc-model', '\uD83E\uDD16 ' + m.model));
+        card.appendChild(el('div', 'ai-lc-hint', AI_EXPERT_CONFIG.linkHint));
+        var a = el('a', 'ai-open-btn' + (ok ? '' : ' disabled'), ok ? 'פתח את עוזר ה-AI ↗' : 'הקישור טרם הוגדר');
+        if (ok) { a.href = m.url.trim(); a.target = '_blank'; a.rel = 'noopener noreferrer'; }
+        card.appendChild(a);
+        if (ok) card.appendChild(el('div', 'ai-lc-warn', 'הקישור נפתח בחלון חדש (NotebookLM). ייתכן שתידרש כניסה עם חשבון Google.'));
+        body.appendChild(card);
+    }
+
+    function rerender(){ if (document.getElementById('page-ai')) render(); }
+    if (typeof showTechPortal === 'function') { var _s = showTechPortal; showTechPortal = function(){ _s.apply(this, arguments); state.msg = ''; rerender(); }; }
+    if (typeof techLogout === 'function') { var _l = techLogout; techLogout = function(){ _l.apply(this, arguments); state.brand = null; state.model = null; state.edit = false; state.draft = null; state.msg = ''; rerender(); }; }
+
+    // כניסה לקטגוריה: מתחילים משלב המותג, אבל לא מאבדים טיוטת עריכה פתוחה
+    var oldSwitch = switchTab;
+    switchTab = function(id, b){
+        oldSwitch(id, b);
+        if (id === 'ai') { state.brand = null; state.model = null; render(); }
+    };
+
+    if (typeof TRANSLATIONS !== 'undefined') {
+        if (TRANSLATIONS.he) TRANSLATIONS.he.tab_ai = '\uD83E\uDD16 מומחה AI';
+        if (TRANSLATIONS.en) TRANSLATIONS.en.tab_ai = '\uD83E\uDD16 AI Expert';
+        if (TRANSLATIONS.ar) TRANSLATIONS.ar.tab_ai = '\uD83E\uDD16 خبير AI';
+    }
+
+    // לשונית ב"עריכת האתר" שמעבירה למסך העריכה
+    function injectEditorTab(){
+        var tabs = document.querySelector('.ae-tabs'), pane = document.querySelector('.ae-body');
+        if (!tabs || !pane || document.getElementById('ae-ai')) return;
+        var tb = el('button', 'ae-tab', 'מומחה AI'); tb.type = 'button';
+        var p = el('div', 'ae-pane'); p.id = 'ae-ai';
+        p.appendChild(el('div', 'ae-note', 'עריכת מותגים, דגמים וקישורים של מומחה AI נעשית במסך העריכה בלשונית "מומחה AI".'));
+        p.appendChild(btn('ae-btn primary', 'פתח מסך עריכה', function(){
+            aeClose();
+            var t = document.querySelector('.tab-btn[data-i18n-tab="ai"]');
+            switchTab('ai', t); state.edit = true; state.draft = null; render();
+        }));
+        pane.appendChild(p);
+        tb.addEventListener('click', function(){ aeTab('ai', tb); });
+        var backupTab = Array.prototype.find.call(tabs.children, function(x){ return /גיבוי/.test(x.textContent); });
+        tabs.insertBefore(tb, backupTab || null);
+    }
+    window.addEventListener('DOMContentLoaded', injectEditorTab);
+    if (document.readyState !== 'loading') injectEditorTab();
+})();
 </script>
 </body>
 </html>
